@@ -2,7 +2,7 @@
 ### Add new contract
 Requieres authentication. The signature must be performed from an authorized Address.
 
-```
+```json
 {
   "id": "req-2345679",
   "request": {
@@ -14,7 +14,7 @@ Requieres authentication. The signature must be performed from an authorized Add
 }
 ```
 **Response:**
-```
+```json
 {
   "id": "req-2345679",
   "response": {
@@ -29,7 +29,7 @@ Requieres authentication. The signature must be performed from an authorized Add
 ### Delete contract
 Requieres authentication. The signature must be performed from an authorized Address.
 
-```
+```json
 {
   "id": "req-2345679",
   "request": {
@@ -41,7 +41,7 @@ Requieres authentication. The signature must be performed from an authorized Add
 }
 ```
 **Response:**
-```
+```json
 {
   "id": "req-2345679",
   "response": {
@@ -57,7 +57,7 @@ Requieres authentication. The signature must be performed from an authorized Add
 
 Returns the Merkle Root for a specific token contract and block.
 
-```
+```json
 {
   "id": "req-2345679",
   "request": {
@@ -69,7 +69,7 @@ Returns the Merkle Root for a specific token contract and block.
 }
 ```
 **Response:**
-```
+```json
 {
   "id": "req-2345679",
   "response": {
@@ -87,7 +87,7 @@ Get the Merkle Proof for a specific token contract and a block number (ethereum)
 
 The address for the merkle proof is obtained from the signature.
 
-```
+```json
 {
   "id": "req-2345679",
   "request": {
@@ -100,7 +100,7 @@ The address for the merkle proof is obtained from the signature.
 }
 ```
 **Response:**
-```
+```json
 {
   "id": "req-2345679",
   "response": {
@@ -118,7 +118,7 @@ The address for the merkle proof is obtained from the signature.
 
 Checks a Merkle Proof for a specific token contract and a block number (ethereum).
 
-```
+```json
 {
   "id": "req-2345679",
   "request": {
@@ -132,7 +132,7 @@ Checks a Merkle Proof for a specific token contract and a block number (ethereum
 }
 ```
 **Response:**
-```
+```json
 {
   "id": "req-2345679",
   "response": {
